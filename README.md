@@ -7,6 +7,8 @@ Node.js 20+:
 ```sh
 npm install
 npm run dev
+# In another terminal:
+npm test
 npm run build
 ```
 Visit http://localhost:3000. The project catalog is defined in app/page.js and styled in app/style.css. No credentials, external images or private data are included.
@@ -20,7 +22,22 @@ These projects are AI-assisted original portfolio starters. Review, run, underst
 The GitHub Actions workflow is configured for pushes, pull requests and manual runs. To reproduce the automated verification locally after satisfying the setup prerequisites:
 
 ```sh
-npm install && npm run build
+npm install && npm test && npm run build
 ```
 
 A configured workflow is not evidence that a run succeeded; check the Actions tab for the latest result. This repository is a portfolio demonstration, not a production deployment.
+
+## Interactive business labs
+
+Run the app locally, then open http://localhost:3000/labs. Four original AI-assisted mini-applications demonstrate client forms, reusable business logic and server-side validation:
+
+| Project | Features |
+| --- | --- |
+| Invoice Studio | Editable line items, integer-cent arithmetic, configurable tax |
+| Expense Lens | Expense categories, budget totals and overrun reporting |
+| Import Inspector | Quoted CSV fields, malformed-row checks, duplicate emails and validated records |
+| Capacity Planner | Team capacity, assignment validation and workload reports |
+
+Each project uses a React UI and a Next.js JSON endpoint (`POST /api/labs/{kind}`), where kind is `invoice`, `expenses`, `csv` or `capacity`. Input validation is handled by independent modules in `lib/labs`. Requests are calculated without permanent server storage; demo inputs persist locally in the browser. Use synthetic data rather than sensitive business or personal records.
+
+Run `npm test` to check calculation accuracy, error handling, CSV parsing and all four API handlers. These mini-applications are educational prototypes, not production services.
