@@ -52,7 +52,7 @@ Explore the [Bagisto-oriented Laravel toolkit](https://github.com/may786/laravel
 
 ## Python / Django e-commerce
 
-The [Northline Commerce lab](https://github.com/may786/python-coding-challenges/tree/main/django-commerce-lab) demonstrates Django catalog search, cart and checkout, fulfillment, order cancellation, customer support tickets and read-only inventory reports. Includes local setup, migrations, 20 regression tests and six extension exercises. No production deployment is claimed.
+The [Northline Commerce lab](https://github.com/may786/python-coding-challenges/tree/main/django-commerce-lab) demonstrates Django catalog search, cart and checkout, fulfillment, order cancellation, customer support tickets and read-only inventory reports. Includes local setup, migrations, 37 regression tests and six extension exercises. No production deployment is claimed.
 
 ## REST API engineering projects
 
