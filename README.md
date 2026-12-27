@@ -62,3 +62,7 @@ The [Northline Commerce lab](https://github.com/may786/python-coding-challenges/
 | [Laravel Inventory API v1](https://github.com/may786/laravel-rest-api/blob/main/docs/inventory-api.md) | 7 operations for product CRUD, soft archive, optimistic concurrency and transactional stock ledger; [OpenAPI](https://github.com/may786/laravel-rest-api/blob/main/docs/inventory-openapi.json) |
 
 Both projects include original implementation code, integration tests, example API workflows and CI. They are educational local services using synthetic data, not production deployments.
+
+## Payment integrations
+
+The [Next.js store](https://github.com/may786/multivendor-ecommerce) and [Django commerce lab](https://github.com/may786/python-coding-challenges/tree/main/django-commerce-lab) now contain original Stripe hosted Checkout integrations, test-mode guards, signature-verified webhook processing, idempotent stock reservations and expiry handling. Gateway sessions are mocked in CI; real sandbox setup is still required. No live transactions or seller payouts are implemented.
