@@ -49,3 +49,7 @@ The homepage includes a keyword search, technology filter, unique repository ent
 ## Bagisto / Laravel e-commerce maintenance
 
 Explore the [Bagisto-oriented Laravel toolkit](https://github.com/may786/laravel-rest-api/tree/main/maintenance/bagisto) for catalog auditing, dry-run migration plans, media integrity checks and backup checksum verification. Four read-only Artisan commands and 14 dedicated tests use synthetic data. Integration against actual Bagisto versions requires separate staging work.
+
+## Python / Django e-commerce
+
+The [Northline Commerce lab](https://github.com/may786/python-coding-challenges/tree/main/django-commerce-lab) demonstrates Django catalog search, cart and checkout, fulfillment, order cancellation, customer support tickets and read-only inventory reports. Includes local setup, migrations, 20 regression tests and six extension exercises. No production deployment is claimed.
