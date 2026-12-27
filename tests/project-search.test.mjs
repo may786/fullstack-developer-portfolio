@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {uniqueProjects,technologyOptions,searchProjects} from '../lib/project-search.mjs';
+const data=[{repo:'inventory',title:'Inventory Manager',type:'Application',stack:['Laravel','PHP'],description:'Atomic inventory updates'},{repo:'dashboard',title:'Admin Dashboard',type:'Application',stack:['React','TypeScript'],description:'Responsive data filters'},{repo:'inventory',title:'Duplicate',type:'Application',stack:['PHP'],description:''}];
+const unique=uniqueProjects(data);
+test('directory deduplicates and preserves first entry',()=>{assert.equal(unique.length,2);assert.equal(unique[0].title,'Inventory Manager');assert.equal(data.length,3)});
+test('case insensitive multiple search terms',()=>assert.deepEqual(searchProjects(unique,'  ATOMIC laravel ').map(p=>p.repo),['inventory']));
+test('technology and keyword filters work together',()=>{assert.equal(searchProjects(unique,'dashboard','React').length,1);assert.equal(searchProjects(unique,'dashboard','Laravel').length,0)});
+test('empty filters and zero results',()=>{assert.equal(searchProjects(unique).length,2);assert.equal(searchProjects(unique,'missing').length,0)});
+test('technology options are distinct and sorted',()=>assert.deepEqual(technologyOptions(data),['Laravel','PHP','React','TypeScript']));

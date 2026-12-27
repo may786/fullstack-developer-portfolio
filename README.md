@@ -41,3 +41,7 @@ Run the app locally, then open http://localhost:3000/labs. Four original AI-assi
 Each project uses a React UI and a Next.js JSON endpoint (`POST /api/labs/{kind}`), where kind is `invoice`, `expenses`, `csv` or `capacity`. Input validation is handled by independent modules in `lib/labs`. Requests are calculated without permanent server storage; demo inputs persist locally in the browser. Use synthetic data rather than sensitive business or personal records.
 
 Run `npm test` to check calculation accuracy, error handling, CSV parsing and all four API handlers. These mini-applications are educational prototypes, not production services.
+
+## Explore the project directory
+
+The homepage includes a keyword search, technology filter, unique repository entries, result counts and accessible empty-state feedback. Each business-lab card opens its corresponding interactive demo. Additional practice is available in the [Python algorithms lab](https://github.com/may786/python-coding-challenges/tree/main/algorithms) and [Laravel component lab](https://github.com/may786/php-programming-exercises/tree/main/laravel-lab). The [RetailDesk POS](https://github.com/may786/pos-accounting-system) also supports receipt-based partial returns and net-sales reports.

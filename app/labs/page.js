@@ -41,11 +41,12 @@ export default function Labs(){
  const [error,setError]=useState('');
  const [loading,setLoading]=useState(false);
  const [ready,setReady]=useState(false);
+ useEffect(()=>{const id=window.location.hash.slice(1);if(LABS.some(l=>l.id===id))setKind(id);},[]);
  useEffect(()=>{try{const old=localStorage.getItem('portfolio-business-labs-v1');if(old){const parsed=JSON.parse(old);setData({...initial,...parsed});}}catch{}setReady(true);},[]);
  useEffect(()=>{if(ready)try{localStorage.setItem('portfolio-business-labs-v1',JSON.stringify(data));}catch{}},[data,ready]);
  const current=data[kind];
  function update(key,value){setData(old=>({...old,[kind]:{...old[kind],[key]:value}}));setResult(null);setError('');}
- function choose(id){setKind(id);setResult(null);setError('');}
+ function choose(id){window.history.replaceState(null,'','#'+id);setKind(id);setResult(null);setError('');}
  function reset(){setData(old=>({...old,[kind]:structuredClone(initial[kind])}));setResult(null);setError('');}
  async function submit(event){
    event.preventDefault();setLoading(true);setError('');setResult(null);
