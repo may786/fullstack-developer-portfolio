@@ -45,3 +45,7 @@ Run `npm test` to check calculation accuracy, error handling, CSV parsing and al
 ## Explore the project directory
 
 The homepage includes a keyword search, technology filter, unique repository entries, result counts and accessible empty-state feedback. Each business-lab card opens its corresponding interactive demo. Additional practice is available in the [Python algorithms lab](https://github.com/may786/python-coding-challenges/tree/main/algorithms) and [Laravel component lab](https://github.com/may786/php-programming-exercises/tree/main/laravel-lab). The [RetailDesk POS](https://github.com/may786/pos-accounting-system) also supports receipt-based partial returns and net-sales reports.
+
+## Bagisto / Laravel e-commerce maintenance
+
+Explore the [Bagisto-oriented Laravel toolkit](https://github.com/may786/laravel-rest-api/tree/main/maintenance/bagisto) for catalog auditing, dry-run migration plans, media integrity checks and backup checksum verification. Four read-only Artisan commands and 14 dedicated tests use synthetic data. Integration against actual Bagisto versions requires separate staging work.
