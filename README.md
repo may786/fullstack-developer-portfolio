@@ -66,3 +66,31 @@ Both projects include original implementation code, integration tests, example A
 ## Payment integrations
 
 The [Next.js store](https://github.com/may786/multivendor-ecommerce) and [Django commerce lab](https://github.com/may786/python-coding-challenges/tree/main/django-commerce-lab) now contain original Stripe hosted Checkout integrations, test-mode guards, signature-verified webhook processing, idempotent stock reservations and expiry handling. Gateway sessions are mocked in CI; real sandbox setup is still required. No live transactions or seller payouts are implemented.
+
+## Project screenshots
+
+Actual screenshots of locally running demonstration applications with synthetic data. The payment integrations are sandbox-only; no live transactions or deployment is claimed.
+
+### [Marketlane](https://github.com/may786/multivendor-ecommerce)
+
+Next.js storefront and test-mode payment integration.
+
+![Marketlane local demo screenshot](public/screenshots/marketlane.jpg)
+
+### [Northline Commerce](https://github.com/may786/python-coding-challenges/tree/main/django-commerce-lab)
+
+Django catalog, checkout and fulfillment.
+
+![Northline Commerce local demo screenshot](public/screenshots/northline.jpg)
+
+### [RetailDesk POS](https://github.com/may786/pos-accounting-system)
+
+Point of sale, receipts, returns and reporting.
+
+![RetailDesk POS local demo screenshot](public/screenshots/retaildesk.jpg)
+
+### [CareerBoard](https://github.com/may786/fullstack-job-portal)
+
+Vacancy search and application workflow.
+
+![CareerBoard local demo screenshot](public/screenshots/careerboard.jpg)
